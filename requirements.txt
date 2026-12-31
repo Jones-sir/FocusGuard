@@ -1,0 +1,11 @@
+# 运行依赖。推荐安装到项目内 vendor/ 目录（main.py 会自动把 vendor/ 加入 sys.path）：
+#   python -m pip install -r requirements.txt -t vendor
+uiautomation==2.0.29
+comtypes==1.5.1
+pystray==0.19.5
+six==1.17.0
+Pillow==13.0.0
+
+# 仅打包时需要（建议安装在 Python 环境本身，而不是 vendor/）：
+#   python -m pip install pyinstaller
+pyinstaller==6.22.3
